@@ -1,0 +1,13 @@
+{
+  "query": "latest open source realtime voice cloning for creative agents",
+  "mode": "roundtable",
+  "characters": 5,
+  "voice_backend": "dramabox-modal",
+  "run_voice": false,
+  "outputs": [
+    "voice_manifest.json",
+    "voice_script.md",
+    "notebooklm_commands.sh",
+    "dramabox_commands.sh"
+  ]
+}
